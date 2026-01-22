@@ -4,8 +4,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Disarankan pakai environment variable
-# export GROQ_API_KEY="gsk_xxxxxxxxxxxxxxxxxxxxx"
 client = Groq(
     api_key = os.getenv("GROQ_API_KEY")
 )
